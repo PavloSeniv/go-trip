@@ -2,4 +2,7 @@
 **/node_modules
 **/.idea
 **/gulp/config/ftp.js
+
+# OS
+.DS_Store
 # ------ Up Here ------

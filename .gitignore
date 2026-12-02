@@ -6,7 +6,4 @@
 # OS
 .DS_Store
 
-# build output (деплой — ручний FTP, у git не тримаємо)
-/go-trip/
-/go-trip.zip
 # ------ Up Here ------
